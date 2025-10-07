@@ -1,0 +1,5 @@
+Algorithm,ArraySize,Time(ns),Comparisons,Swaps,MaxDepth
+MergeSort,100,319625,819,624,2
+QuickSort,100,561750,516,365,1
+DeterministicSelect,100,1777000,191,186,0
+ClosestPair,50,2976000,0,0,0
